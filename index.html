@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lunvireo — студия мобильной разработки</title>
+  <meta name="description" content="Lunvireo создаёт приложения для повседневных задач. Попробуйте «Когда выходной?» — календарь смен, общих выходных и дохода для Android.">
+  <meta name="theme-color" content="#091b2f">
+  <link rel="canonical" href="https://efndmt-byte.github.io/lunvireo/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Lunvireo">
+  <meta property="og:title" content="Lunvireo — студия мобильной разработки">
+  <meta property="og:description" content="Приложения на каждый день. Откройте демо календаря смен «Когда выходной?» прямо в браузере.">
+  <meta property="og:url" content="https://efndmt-byte.github.io/lunvireo/">
+  <meta property="og:image" content="https://efndmt-byte.github.io/lunvireo/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Lunvireo. Парусник в лунной дорожке на горном озере">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="star" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 0C13.5 9.1 14.8 10.4 23.5 12 14.8 13.6 13.5 14.9 12 24 10.5 14.9 9.2 13.6.5 12 9.2 10.4 10.5 9.1 12 0Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12H20M13 5l7 7-7 7"/></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="4"/><path d="M7 3v4m10-4v4M3 10h18M8 14h2m4 0h2m-8 3h2"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="rest" viewBox="0 0 24 24"><path d="M2 17h20M6 21h12M6 17a6 6 0 0 1 12 0M12 3v3m8.5 2-2 2m-15-2 2 2"/></symbol>
+    <symbol id="pay" viewBox="0 0 24 24"><path d="M4 9V6a2 2 0 0 1 2-2h12v4M4 6a2 2 0 0 0 2 2h13a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM21 12h-4a2 2 0 0 0 0 4h4"/></symbol>
+  </svg>
+  <a class="skip" href="#apps">Перейти к приложениям</a>
+  <main>
+    <div class="hero">
+      <picture>
+        <source media="(max-width: 760px)" srcset="assets/lake-small.webp">
+        <img class="lake" src="assets/lake.webp" alt="" width="2880" height="1368" fetchpriority="high">
+      </picture>
+      <div class="wrap front">
+        <header>
+          <a class="logo" href="#top" aria-label="Lunvireo, в начало"><img src="assets/logo-light.svg" alt="Lunvireo" width="420" height="100"></a>
+          <button type="button" id="menu" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню"><span></span><span></span></button>
+          <nav id="nav" aria-label="Меню сайта">
+            <a href="#apps">Приложения</a>
+            <a href="#studio">О студии</a>
+            <a href="#faq">Вопросы</a>
+            <a class="btn outline" href="demo.html">Открыть демо <svg class="ico diag" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </nav>
+        </header>
+        <div class="intro">
+          <p class="label"><svg class="ico" aria-hidden="true"><use href="#star"/></svg> Студия мобильной разработки</p>
+          <h1>Приложения <em>на каждый день</em></h1>
+          <p class="lead">В Lunvireo мы создаём простые инструменты, которые помогают планировать работу и&nbsp;находить время для&nbsp;себя.</p>
+          <a class="btn gold" href="#apps">Наши приложения <svg class="ico down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+
+    <section id="apps" aria-labelledby="apptitle" class="wrap product">
+      <div class="info">
+        <div class="app-title">
+          <img src="assets/kogda.png" width="192" height="192" alt="">
+          <div>
+            <p class="label">График смен <span>·</span> Android</p>
+            <h2 id="apptitle">Когда выходной?</h2>
+          </div>
+        </div>
+        <p class="about-app">Утром смена в больнице, вечером приём в&nbsp;клинике. Хватит ли времени на дорогу? Сколько получится за&nbsp;день? Откройте дату и&nbsp;увидите обе смены, перерыв и&nbsp;заработок.</p>
+      </div>
+      <div class="features" role="group" aria-label="Выберите экран приложения">
+        <button type="button" aria-pressed="true" aria-controls="view" data-screen="workplaces" data-alt="Два рабочих графика в календаре на март">
+          <svg class="ico" aria-hidden="true"><use href="#calendar"/></svg>Несколько работ в календаре
+        </button>
+        <button type="button" aria-pressed="false" aria-controls="view" data-screen="agenda" data-alt="Две смены за день, время между ними и общий доход">
+          <svg class="ico" aria-hidden="true"><use href="#clock"/></svg>Две смены в один день
+        </button>
+        <button type="button" aria-pressed="false" aria-controls="view" data-screen="together" data-alt="Сравнение двух графиков и выбор дня для отгула">
+          <svg class="ico" aria-hidden="true"><use href="#rest"/></svg>Общие выходные с близкими
+        </button>
+        <button type="button" aria-pressed="false" aria-controls="view" data-screen="income" data-alt="Прогноз дохода за месяц и сумма за отработанные смены">
+          <svg class="ico" aria-hidden="true"><use href="#pay"/></svg>Прогноз дохода за месяц
+        </button>
+      </div>
+      <div class="try">
+        <a class="btn dark" href="demo.html">Попробовать в браузере <svg class="ico diag" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <p>Бесплатно, без установки и регистрации</p>
+      </div>
+      <div class="gallery" role="group" aria-label="Снимки экрана приложения">
+        <svg class="orbit" viewBox="0 0 500 590" fill="none" aria-hidden="true">
+          <circle cx="249" cy="295" r="201"/><circle cx="249" cy="295" r="252"/>
+          <use href="#star" x="66" y="102" width="27" height="27"/><use href="#star" x="435" y="382" width="23" height="23"/>
+          <use href="#star" x="467" y="360" width="12" height="12"/><use href="#star" x="37" y="463" width="12" height="12"/>
+        </svg>
+        <div id="view">
+          <img src="assets/workplaces.webp" width="720" height="1280" alt="Два рабочих графика в календаре на март">
+        </div>
+        <button class="prev circle" type="button" aria-label="Предыдущий экран"><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button>
+        <button class="next circle" type="button" aria-label="Следующий экран"><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></button>
+        <span id="current" class="visually-hidden" aria-live="polite" aria-atomic="true"></span>
+      </div>
+    </section>
+
+    <section id="studio" aria-labelledby="studio-title">
+      <div class="wrap story">
+        <div>
+          <p class="label"><svg class="ico" aria-hidden="true"><use href="#star"/></svg> О студии</p>
+          <h2 id="studio-title">Lunvireo</h2>
+        </div>
+        <div>
+          <p>Мы — независимая студия мобильной разработки. Идеи для приложений берём из повседневной жизни.</p>
+          <p>Когда у&nbsp;нас совпадут выходные? В&nbsp;нашем первом приложении достаточно ввести два графика. Календарь найдёт общие свободные дни и&nbsp;подскажет, когда лучше взять отгул.</p>
+          <p>В наших приложениях мы ценим понятный интерфейс, работу без интернета и&nbsp;бережное отношение к&nbsp;личным данным.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap questions" id="faq" aria-labelledby="questions-title">
+      <h2 id="questions-title">Вопросы<br> <em>и ответы</em></h2>
+      <div>
+        <details>
+          <summary>Где скачать «Когда выходной?»</summary>
+          <p>Готовим приложение для Android к публикации в&nbsp;RuStore. Пока можно <a href="demo.html">открыть демо</a> на телефоне или компьютере. В нём уже есть пример с двумя местами работы.</p>
+        </details>
+        <details>
+          <summary>Что входит в бесплатную версию?</summary>
+          <p>Один рабочий график с одной сменой в день, расчёт дохода, поиск общих выходных и подбор отгула. В «Плюс» можно вести несколько работ и добавлять несколько смен на одну дату. Во время тестирования все функции «Плюс» открыты бесплатно. Рекламы нет.</p>
+        </details>
+        <details>
+          <summary>Как добавить вторую смену на ту же дату?</summary>
+          <p>В режиме «Плюс» откройте день в календаре и нажмите «Добавить смену». Выберите место работы, укажите время и сохраните запись. В <a href="demo.html">демо</a> сразу откроется пример такого дня.</p>
+        </details>
+        <details>
+          <summary>Сохранится ли график после закрытия демо?</summary>
+          <p>Демо хранит изменения в памяти страницы. После обновления снова откроется исходный пример. Используйте для проверки вымышленные данные. В приложении для Android график сохраняется на устройстве, а для переноса на другой телефон можно создать резервную копию.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <a href="#top" class="logo" aria-label="Lunvireo, в начало"><img src="assets/logo-light.svg" alt="Lunvireo" width="420" height="100"></a>
+      <span>© 2027 Lunvireo</span>
+      <button id="privacy" type="button" aria-haspopup="dialog">Конфиденциальность</button>
+      <a class="up" href="#top">Наверх <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
+  <dialog aria-labelledby="privacy-title">
+    <form method="dialog"><button aria-label="Закрыть" class="circle">×</button></form>
+    <h2 id="privacy-title">Данные на сайте</h2>
+    <p>Сайт Lunvireo и демо работают без регистрации, рекламных сетей, сторонних счётчиков и форм сбора контактов. Шрифты и изображения загружаются с того же сайта.</p>
+    <p>Календарь в демо работает в памяти браузера. График и ставки не отправляются студии. Если вы выгрузите файл или поделитесь графиком, копия останется там, куда вы её отправите.</p>
+    <p>Сайт размещён на GitHub Pages. При открытии страниц GitHub получает технические данные запроса, включая IP-адрес. Подробнее — в <a href="https://docs.github.com/ru/site-policy/privacy-policies/github-general-privacy-statement" rel="noreferrer" target="_blank">политике конфиденциальности GitHub</a>.</p>
+  </dialog>
+</body>
+</html>
